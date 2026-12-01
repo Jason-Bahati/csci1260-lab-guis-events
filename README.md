@@ -19,4 +19,5 @@ With Visual Studio on Windows, the program is `build\Debug\gui_events_lab.exe`.
 
 ## What I did not finish
 
-(Write "Nothing" if all four parts match the expected output.)
+Nothing
+
