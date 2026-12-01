@@ -45,7 +45,7 @@ Order CoffeeBar::FinishNext()
     // the order you just finished was the last one in line.
 
     if (waiting.empty()) {
-        throw std::runtime_error("No orders are waiting");
+        throw std::runtime_error("No orders are waiting.");
     }
     Order order = waiting.front();
     waiting.pop();
